@@ -1,8 +1,6 @@
 ## Config
 
 ```
-(load-file "~/path/to/calendar-grid-mode.el")
-(setq calendar-grid-directory "~/path/to/your/calendar/files/")
-(setq calendar-grid-columns 4)
-(global-set-key (kbd "C-c c g") 'calendar-grid)
+;; Load the calendar grid mode
+(load-file "~/.emacs.d/calendar-columns.el")
 ```
